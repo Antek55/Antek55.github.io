@@ -1,0 +1,13 @@
+{
+    "title": "Rhythmanalysis",
+    "closing_info": false,
+    "closing": "2030-05-02 22:05",
+    "en_available": false,
+    "fields": [
+        {
+            "type": "TerminyCompo",
+            "first": "2026-12-01",
+            "days": 7
+        }
+    ]
+}
